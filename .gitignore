@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+*.env
+card-data.tar.bz2
